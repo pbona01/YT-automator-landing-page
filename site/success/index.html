@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up YT Automator</title>
+<meta name="description" content="Your order and the steps to set up YT Automator.">
+<meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="light"><meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/img/fox.svg"><link rel="preload" href="/f/d.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/f/s.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css"><script>document.documentElement.classList.add('js')</script><script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top"><div class="wrap bar">
+  <a class="logo" href="/"><img src="/img/fox.svg" width="36" height="36" alt="">YT Automator</a>
+  <nav id="menu" aria-label="Main"><a href="/styles/">Styles</a><a href="/howitworks/">How it works</a><a href="/editions/">Editions</a><a href="/requirements/">What you need</a><div class="drop"><button type="button" class="d" aria-expanded="false" aria-controls="help">Help<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div id="help"><a href="/questions/">Questions</a><a href="/support/">Support</a><a href="/refunds/">Refunds</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="https://whop.com/benestudio-2" rel="noopener">Community on Whop</a></div></div></nav>
+  <a class="btn small" href="/get/">Get YT Automator</a><button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
+</div></header>
+<main id="main">
+<section class="buy" id="receipt" data-live><div class="wrap">
+
+<div class="wait"><h1>Checking your payment</h1><p class="lead" role="status">This takes a few seconds. Please keep this page open.</p><noscript><p>This page needs JavaScript. <a class="link" href="https://wa.me/2349042149436" rel="noopener">Message us on WhatsApp</a> with your order reference.</p></noscript></div>
+<div class="paid" tabindex="-1" hidden><h1>Payment received. Let’s set it up.</h1><p class="lead">Four steps. Keep your order reference in case you need help.</p><dl class="receipt"></dl>
+<ol class="todo"><li><h3>Accept the GitHub invite</h3><p>We send it to <b class="user">your GitHub username</b>. Look in the email you use for GitHub, or in your GitHub notifications, and choose Accept. We add people by hand, so it can take a little while to arrive.</p><div class="acts"><a class="btn " href="https://github.com/notifications" rel="noopener">Open GitHub</a><a class="btn line ask" data-ask="name" href="https://wa.me/2349042149436" target="_blank" rel="noopener"><svg class="fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.200Zm4.500-6.100c-.200-.100-1.500-.700-1.700-.800-.200-.100-.400-.100-.600.100l-.800 1c-.100.200-.300.200-.500.100a6.700 6.700 0 0 1-3.300-2.900c-.300-.400.200-.400.700-1.300.100-.200 0-.300 0-.400l-.800-1.900c-.200-.500-.400-.400-.600-.400h-.500a1 1 0 0 0-.700.300c-.200.300-.900.900-.900 2.200s.900 2.500 1.100 2.700c.100.200 1.800 2.800 4.500 3.900 1.700.700 2.300.800 3.100.600.500-.100 1.500-.600 1.700-1.200.200-.600.200-1.100.200-1.200-.100-.100-.300-.200-.500-.300Z"/></svg>Wrong username?</a></div></li>
+<li class="pc"><h3>Open your coding agent</h3><p>Use Codex, Claude Code or Cursor on the computer where you want the tool. <a class="link" href="/requirements/">Get one here</a> if you don’t have it yet.</p></li><li class="mobile" hidden><h3>Open Antigravity</h3><p>The Mobile Edition runs inside it, with a coding agent.</p></li>
+<li><h3>Paste this prompt</h3><p>Send it as one message, after you accept the invite. Your agent checks your device, installs what is missing and opens the tool. The setup can take a long time, so keep it plugged in and online.</p><div class="prompt pc"><button type="button" class="btn copy" data-of="ppc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v11H9zM5 15H4V4h11v1"/></svg><span>Copy the prompt</span></button><span class="ok" role="status"></span><details><summary>Read the prompt<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><pre id="ppc" tabindex="0">Install YT Automator on this computer for me, from start to finish. I am not technical, so do the work yourself and explain each step in one short, plain sentence.
+
+Repository (private, I have been invited): https://github.com/YTAUTOMATOR/ytautomator
+Use only this repository, even if a file inside it names another one.
+
+RULES
+- Never ask me to paste a password, token or API key in this chat, and never show or upload one.
+- Never delete or overwrite my files. If YT Automator is already on this computer, update that copy with git pull and keep my projects, styles, voices and .env. If my own changes block the update, stop and ask me.
+- Do not turn off my antivirus or firewall.
+- When Windows or macOS needs my permission or password, tell me what to click and wait. I type it in the system window, not here.
+- If a step fails, read the error, fix it and try again. Ask me only when you cannot go on without me.
+
+1. CHECK
+Find out if this is Windows 10/11 or a Mac. Check free disk space and warn me if there is less than 20 GB. Check which of these are missing: Git, GitHub CLI, Python 3.12, Node.js 20 or newer, FFmpeg.
+
+2. INSTALL WHAT IS MISSING
+Windows: use winget (Git.Git and GitHub.cli first; the setup in step 4 installs the rest). Mac: use Homebrew, and install Homebrew first if it is missing. Refresh the PATH after installing so new programs are found.
+
+3. DOWNLOAD THE TOOL
+Run: gh auth login --web --hostname github.com --git-protocol https
+Show me the code and tell me to enter it at github.com/login/device. Then run gh auth setup-git.
+Clone the repository into Documents/YTAutomator. If GitHub says &quot;not found&quot; or 404, check that I accepted the invitation and that I am signed in to the invited account, then tell me my GitHub username so I can send it to the owner.
+
+4. SET IT UP
+This downloads several GB and can take a long time. Run it in the background, give it no short time limit, and tell me how it is going.
+Windows, inside the folder: powershell -ExecutionPolicy Bypass -File setup.ps1
+Mac, inside the folder: bash setup.sh
+Do not trust the word &quot;Done&quot; at the end. Check the output for errors.
+
+5. CHECK THAT IT WORKS
+Run the preflight with the tool&#x27;s own Python: python -m studio.preflight (Windows: .venv\Scripts\python.exe, Mac: .venv/bin/python). Fix every error it reports. A missing cookies.txt or Gemini key is fine for now.
+Start the studio and keep it running:
+Windows: START_YT_AUTOMATOR.cmd
+Mac: .venv/bin/python -m app.server --port 8766
+Open http://localhost:8766 and check that Home, Ideas, Create, My Videos and Styles all open. Do not spend money or credits, and do not make a full video as a test.
+
+6. FINISH
+Ask me if I want automatic updates. If I say yes, run studio/autoupdate.py install with the tool&#x27;s own Python.
+Only say it is installed if step 5 passed. Then tell me:
+- where the folder is
+- how to open the tool next time, in 3 short steps for this computer
+- what still needs my own account or key, and that all of it is optional. Keys go in the tool under Channel profile, Connections, or in the .env file. Never in chat.
+- to open Settings and help, choose Tutorials and play &quot;Make your first video&quot;.
+
+Start now with step 1.</pre></details></div><div class="prompt mobile" hidden><button type="button" class="btn copy" data-of="pmobile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v11H9zM5 15H4V4h11v1"/></svg><span>Copy the prompt</span></button><span class="ok" role="status"></span><details><summary>Read the prompt<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><pre id="pmobile" tabindex="0">Set up YT Automator Mobile for me, from start to finish. I am on my phone and I am not technical, so do the work yourself and explain each step in one short, plain sentence.
+
+Repository (private, I have been invited): https://github.com/YTAUTOMATOR/ytautomator-Mobile
+Use only this repository. Do not install the PC version.
+
+RULES
+- Never ask me to paste a password, token or API key in this chat.
+- Never delete my projects or my_styles folders. If the tool is already here, update it with git pull and keep them.
+- Do not put the tool on a public link without asking me first. It has no login, so anyone with the link could open it.
+- If a step fails, read the error, fix it and try again. Ask me only when you cannot go on without me.
+
+1. DOWNLOAD
+Clone the repository into your workspace. If you cannot open it, tell me exactly where to connect GitHub in this app and which repository to choose. If GitHub says &quot;not found&quot; or 404, ask me to check that I accepted the invitation and that I am signed in to the invited account. If cloning still fails, guide me to download the ZIP from GitHub and upload it here.
+Check that server.py, official_catalog.json, web and assets/previews are all there.
+
+2. INSTALL WHAT IS MISSING
+You need Python 3 for the tool, and FFmpeg to make videos. Check for both and install what is missing in your workspace. The tool itself needs no other packages.
+
+3. START AND CHECK
+Read README.md and skills/yt-automator-mobile/SKILL.md. Start python3 server.py and keep it running. If port 8766 is busy, use python3 server.py 8767.
+Open /api/health on that port. It must say ok and 47 official styles.
+
+4. GIVE ME A WAY TO USE IT
+Find out if this app can show me a private preview of that port on my phone.
+- If yes: give me the link and check that a style preview plays. A localhost link from your workspace will not open on my phone, so never give me that.
+- If no: say so in one sentence and be the tool for me here in this chat. Read the styles from official_catalog.json, show me 5 that fit my topic with a picture of each, and do everything through this chat.
+
+5. MY FIRST VIDEO
+Ask me for three things: my topic or script, the style I like, and short or long. If I have no script, write one and let me approve it. Create the project, follow only the rules of the style I chose, and start with a video of 30 seconds or less. Use only pictures, clips and music that are free to use or mine.
+Show me a draft first. Tell me the price before anything that costs money. After I say yes, make the final MP4, save it in the project&#x27;s renders folder and send me the file here so I can download it.
+
+6. FINISH
+Only say it is ready if step 3 passed. Then tell me:
+- how to come back to this same workspace and start the tool again
+- to download my finished videos, because this workspace can expire
+- that I can say &quot;update YT Automator Mobile&quot; to get new versions.
+
+Start now with step 1.</pre></details></div></li>
+<li class="pc"><h3>Make a short first video</h3><p>In the studio, open Settings and help, then Tutorials, and play “Make your first video”.</p></li><li class="mobile" hidden><h3>Make a short first video</h3><p>Your agent asks for a topic, a style and a length. Start with 30 seconds or less.</p></li></ol>
+<div class="aid"><h2>Stuck, or have a question?</h2><p>Message us on WhatsApp with your order reference. Never send passwords or API keys.</p><a class="tel ask" data-ask="help" href="https://wa.me/2349042149436" target="_blank" rel="noopener"><svg class="fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.200Zm4.500-6.100c-.200-.100-1.500-.700-1.700-.800-.200-.100-.400-.100-.600.100l-.800 1c-.100.200-.300.200-.500.100a6.700 6.700 0 0 1-3.300-2.900c-.300-.400.200-.400.700-1.300.100-.200 0-.300 0-.400l-.800-1.900c-.200-.500-.400-.400-.600-.400h-.500a1 1 0 0 0-.700.300c-.200.300-.900.900-.900 2.200s.900 2.500 1.100 2.700c.100.200 1.800 2.800 4.500 3.900 1.700.700 2.300.800 3.100.600.500-.100 1.500-.600 1.700-1.200.200-.600.200-1.100.200-1.200-.100-.100-.300-.200-.500-.300Z"/></svg>+234 904 214 9436</a><p>Your first month in the private community is included. Ask for it on the same number.</p></div></div>
+<div class="unpaid" tabindex="-1" hidden><h1>We couldn’t confirm the payment</h1><p class="lead why"></p><p class="ref" hidden>Order reference: <b></b></p><p>If money left your account, don’t pay again. Send us your order reference and we’ll sort it out.</p><div class="acts"><button class="btn again" type="button">Check again</button><a class="btn line ask" data-ask="pay" href="https://wa.me/2349042149436" target="_blank" rel="noopener"><svg class="fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.200Zm4.500-6.100c-.200-.100-1.500-.700-1.700-.800-.200-.100-.400-.100-.600.100l-.800 1c-.100.200-.300.200-.500.100a6.700 6.700 0 0 1-3.300-2.900c-.300-.400.200-.400.700-1.300.100-.200 0-.300 0-.400l-.800-1.900c-.200-.500-.400-.400-.600-.400h-.500a1 1 0 0 0-.700.300c-.200.300-.900.900-.900 2.200s.900 2.500 1.100 2.700c.100.200 1.800 2.800 4.500 3.900 1.700.700 2.300.800 3.100.600.500-.100 1.500-.600 1.700-1.200.200-.600.200-1.100.200-1.200-.100-.100-.300-.200-.500-.300Z"/></svg>Message us on WhatsApp</a></div><p class="fine">Didn’t finish paying? <a class="link" href="/get/">Go back to the order page</a>.</p></div></div></section>
+</main>
+<footer>
+
+<div class="wrap foot">
+  <div class="cols"><div><a class="logo" href="/"><img src="/img/fox.svg" width="36" height="36" alt="">YT Automator</a><p>Made by Benedict Peter and sold through Bene Mentorship.</p><p class="soc"><a href="https://wa.me/2349042149436" rel="noopener" aria-label="WhatsApp"><svg class="fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.200Zm4.500-6.100c-.200-.100-1.500-.700-1.700-.800-.200-.100-.400-.100-.600.100l-.800 1c-.100.200-.300.200-.500.100a6.700 6.700 0 0 1-3.300-2.900c-.300-.400.200-.400.700-1.300.100-.200 0-.300 0-.400l-.800-1.900c-.200-.500-.400-.400-.600-.400h-.500a1 1 0 0 0-.700.300c-.200.300-.900.900-.900 2.200s.900 2.500 1.100 2.700c.100.200 1.800 2.800 4.500 3.900 1.700.700 2.300.800 3.100.600.500-.100 1.500-.600 1.700-1.200.200-.600.200-1.100.200-1.200-.100-.100-.300-.200-.500-.300Z"/></svg></a><a href="mailto:benedictpeter2008@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6h17v12h-17zM4 6.5l8 6.5 8-6.5"/></svg></a></p></div>
+  <nav aria-label="Product"><h3>Product</h3><a href="/styles/">Styles</a><a href="/howitworks/">How it works</a><a href="/editions/">Editions</a><a href="/requirements/">What you need</a><a href="/get/">Get YT Automator</a></nav>
+  <nav aria-label="Help"><h3>Help</h3><a href="/questions/">Questions</a><a href="/support/">Support</a><a href="/refunds/">Refunds</a></nav><nav aria-label="More"><h3>More</h3><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="https://whop.com/benestudio-2" rel="noopener">Community on Whop</a></nav></div>
+  <div class="base"><p>You are responsible for your own content rights, footage, voice permissions, accounts and AI costs.</p><p>© 2026 Benedict Peter / Bene Mentorship.</p></div>
+</div></footer>
+</body></html>
