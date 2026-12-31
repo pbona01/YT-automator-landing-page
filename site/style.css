@@ -126,3 +126,15 @@ section{padding:72px 0}.hero{padding:28px 0 52px}.tight,.flush{padding-top:0}.he
 .nums .link{display:inline-block;padding:4px 0}
 button.scr{width:100%;cursor:pointer}.looks .scr i{width:44px;height:44px;transition:opacity .2s}.looks .scr.on i{opacity:0}.picker{margin-bottom:12px}.picker+.hold{margin:0 auto 32px}
 @media(max-width:900px){.looks .scr i{width:36px;height:36px;right:8px;bottom:8px}.looks .scr svg{width:17px;height:17px}.picker+.hold{margin-bottom:24px}}
+
+/* both prices under the first buttons, and PC Studio next to Mobile */
+.cost{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 26px;margin-top:20px;color:var(--grey);font-size:18px}.cost b{font-weight:600;color:var(--ink);font-family:Naira,Fun,sans-serif}
+.plan h4{margin:26px 0 0;padding-top:22px;border-top:1px solid var(--line);width:100%;font-size:18px;font-weight:600}.plan .no{margin-top:14px;color:var(--grey)}.ticks.no svg{color:var(--grey)}
+.pickbtn{margin-top:28px}
+.vs{width:100%;max-width:1080px;margin:auto;border-collapse:separate;border-spacing:0;text-align:left;line-height:1.45}.vs th,.vs td{padding:18px 24px;vertical-align:top;border-top:1px solid var(--line);width:39%}.vs tr>:first-child{width:22%;padding-left:0;font-weight:600}
+.vs thead th{border:0;font-size:20px;font-weight:600;padding-bottom:20px}.vs thead b{display:block;font:600 34px/1.2 Naira,Fun,sans-serif;letter-spacing:-.02em}.vs tr>:nth-child(2){background:#fff}.vs thead tr>:nth-child(2){border-radius:var(--r) var(--r) 0 0;padding-top:24px}.vs tbody tr:last-child>:nth-child(2){border-radius:0 0 var(--r) var(--r)}
+.vs td span{display:flex;gap:12px}.vs td svg{flex:none;margin-top:3px;color:var(--deep)}.vs small{display:none}.vs .none,.vs .none svg{color:var(--grey)}
+@media(max-width:760px){.vs,.vs tbody,.vs tr,.vs th,.vs td{display:block;width:auto}.vs thead{display:none}.vs tr{background:#fff;border-radius:var(--r);padding:20px;margin-bottom:12px}.vs tr>:first-child{width:auto;padding:0 0 12px;border:0;font-size:20px}.vs td{padding:12px 0}.vs td+td{padding-bottom:0}.vs small{display:block;font-size:15px;font-weight:600;margin-bottom:2px;color:var(--ink)}.cost{gap:2px 20px}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.vs thead th{padding-top:24px}
+@media(max-width:560px){.cost{flex-direction:column;align-items:center}}
